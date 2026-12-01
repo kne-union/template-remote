@@ -65,12 +65,12 @@ export const globalInit = async () => {
     };
 
     const componentsCoreRemote = {
-        ...registry, remote: "components-core", defaultVersion: '0.1.76',
+        ...registry, remote: "components-core", defaultVersion: '0.7.13',
     };
     remoteLoaderPreset({
         remotes: {
             default: componentsCoreRemote, 'components-core': componentsCoreRemote, 'components-iconfont': {
-                ...registry, remote: "components-iconfont", defaultVersion: '0.1.8',
+                ...registry, remote: "components-iconfont", defaultVersion: '0.3.2',
             }, '<%=name%>': process.env.NODE_ENV === 'development' ? {
                 remote: '<%=name%>', url: '/', tpl: '{{url}}'
             } : {
