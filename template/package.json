@@ -65,22 +65,22 @@
   },
   "devDependencies": {
     "@kne/craco": "^7.1.4",
-    "@kne/react-scripts": "^5.1.6",
-    "@kne/react-fetch": "^1.4.3",
-    "@kne/remote-loader": "^1.2.3",
-    "@testing-library/jest-dom": "^6.4.2",
     "@kne/modules-dev": "^2.5.0",
-    "antd": "^5.14.2",
+    "@kne/react-fetch": "^1.5.7",
+    "@kne/react-scripts": "^5.1.6",
+    "@kne/remote-loader": "^1.5.0",
+    "@testing-library/jest-dom": "^6.4.2",
+    "antd": "^6.6.8",
     "axios": "^1.6.7",
     "classnames": "^2.5.1",
     "cross-env": "^7.0.3",
     "http-proxy-middleware": "^2.0.6",
     "husky": "^9.0.11",
     "lodash": "^4.17.21",
-    "sass": "^1.75.0",
     "prettier": "^3.2.5",
-    "react": "^18.2.0",
-    "react-dom": "^18.2.0",
-    "react-router-dom": "^6.22.2"
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^6.30.6",
+    "sass": "^1.75.0"
   }
 }
